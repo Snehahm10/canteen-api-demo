@@ -52,3 +52,4 @@ public class MenuService {
         return menuItems.remove(id) != null;
     }
 }
+// Team 01 feature simulation: prepare the starter menu for the canteen.
